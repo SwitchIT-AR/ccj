@@ -760,6 +760,11 @@ a.c-celeste:hover {
   margin: 12px;
 }
 
+/* Sello de IA: es un escudo oscuro y vertical, más chico para no pesar al lado de los logos planos. */
+#afiliados img.sello-ia {
+  max-height: 100px;
+}
+
 /* CONTACT */
 #contacto .mail-row {
   background: #333;
@@ -1337,6 +1342,10 @@ button:focus,
     display: inline-block;
     padding: 0;
     margin: 12px 4px;
+  }
+
+  #afiliados img.sello-ia {
+    max-height: 40px;
   }
 
   #actos .container {
